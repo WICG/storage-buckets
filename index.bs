@@ -162,6 +162,8 @@ To <dfn>validate a bucket name</dfn> given string |name|, run the following step
 
 </div>
 
+<div algorithm>
+
 To <dfn>get or expire a bucket</dfn> on a |shelf| given string |name|, run the following steps:
 
 1. Let |bucket| be |shelf|'s [=bucket map=][|name|] if exists. Otherwise return null.
